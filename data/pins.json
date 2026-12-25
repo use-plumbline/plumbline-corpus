@@ -1,0 +1,53 @@
+{
+  "plumbline_commit": "06a88c34b6541ac1ae5b1b772e03b12d8e35e53b",
+  "repositories": {
+    "soroban-examples": {
+      "url": "https://github.com/stellar/soroban-examples",
+      "commit": "a1bf52cde6c11dffd870053bccf3d47ee0206e06"
+    },
+    "stellar-contracts": {
+      "url": "https://github.com/OpenZeppelin/stellar-contracts",
+      "commit": "6ea3075d44de51ea2a0d26fa45cbee6d385731b5"
+    },
+    "scout-soroban-examples": {
+      "url": "https://github.com/CoinFabrik/scout-soroban-examples",
+      "commit": "d977f976955c2a5f7b6ba5ac25e4cac37c2a4ef8"
+    },
+    "blend-contracts-v2": {
+      "url": "https://github.com/blend-capital/blend-contracts-v2",
+      "commit": "0bf9b74d22affa230554c0422d29936011c61e75"
+    },
+    "soroswap-core": {
+      "url": "https://github.com/soroswap/core",
+      "commit": "6eade008ee6794075ad941609e0fef0d1124d3eb"
+    },
+    "axelar-stellar": {
+      "url": "https://github.com/axelarnetwork/axelar-amplifier-stellar",
+      "commit": "6bcf034cd2cacc1899d2231c9b9cd362f4c6e2eb"
+    },
+    "xycloans": {
+      "url": "https://github.com/xycloo/xycloans",
+      "commit": "d9a7ae163e6c7120000532bf4b15b6a96b3a82bc"
+    },
+    "private-payments": {
+      "url": "https://github.com/NethermindEth/stellar-private-payments",
+      "commit": "8b16f82b37f462475c21158a863229fe15760c87"
+    },
+    "trustless-work": {
+      "url": "https://github.com/Trustless-Work/trustlesswork-smart-contract-stellar",
+      "commit": "f0b706eaf6e98aa83bf4f95df42857b5d4c8e847"
+    },
+    "soroban-governor": {
+      "url": "https://github.com/script3/soroban-governor",
+      "commit": "a2ac6de81055be5bd13e31f922c9546309bfdb8a"
+    },
+    "kale-sc": {
+      "url": "https://github.com/kalepail/KALE-sc",
+      "commit": "96a02412bb853b399466cf0a09a09b191bb62811"
+    },
+    "litemint-soroban-contracts": {
+      "url": "https://github.com/litemint/litemint-soroban-contracts",
+      "commit": "d3cca963c4235587c291b1a215c65542c5bdf863"
+    }
+  }
+}
