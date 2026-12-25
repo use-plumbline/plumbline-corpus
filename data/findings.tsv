@@ -1,0 +1,325 @@
+id	repository	rule	file	line	column	message
+7a0431fc	axelar-stellar	contractmeta-missing	contracts/stellar-axelar-example/src/contract.rs	20	1	contract declaration has no authored contractmeta! entry
+68024c32	axelar-stellar	contractmeta-missing	contracts/stellar-axelar-gas-service/src/contract.rs	14	1	contract declaration has no authored contractmeta! entry
+8166563a	axelar-stellar	contractmeta-missing	contracts/stellar-axelar-gateway/src/contract.rs	18	1	contract declaration has no authored contractmeta! entry
+d45d4f37	axelar-stellar	contractmeta-missing	contracts/stellar-axelar-operators/src/contract.rs	14	1	contract declaration has no authored contractmeta! entry
+19905dbb	axelar-stellar	contractmeta-missing	contracts/stellar-interchain-token-service/src/contract.rs	43	1	contract declaration has no authored contractmeta! entry
+e6b80809	axelar-stellar	contractmeta-missing	contracts/stellar-interchain-token/src/contract.rs	19	1	contract declaration has no authored contractmeta! entry
+7dbfef67	axelar-stellar	contractmeta-missing	contracts/stellar-multicall/src/contract.rs	7	1	contract declaration has no authored contractmeta! entry
+6cafcb8b	axelar-stellar	contractmeta-missing	contracts/stellar-token-manager/src/contract.rs	11	1	contract declaration has no authored contractmeta! entry
+4b92f8fb	axelar-stellar	contractmeta-missing	contracts/stellar-token-utils/src/contract.rs	7	1	contract declaration has no authored contractmeta! entry
+f74ac7b9	axelar-stellar	contractmeta-missing	contracts/stellar-upgrader/src/contract.rs	13	1	contract declaration has no authored contractmeta! entry
+97180f65	axelar-stellar	contractmeta-missing	packages/stellar-axelar-std/src/events.rs	87	5	contract declaration has no authored contractmeta! entry
+5faee0c0	axelar-stellar	contractmeta-missing	packages/stellar-axelar-std/src/interfaces/pausable.rs	86	5	contract declaration has no authored contractmeta! entry
+9d0119cb	axelar-stellar	contractmeta-missing	packages/stellar-axelar-std/src/interfaces/testdata/contract_non_trivial_migration.rs	14	1	contract declaration has no authored contractmeta! entry
+6d95b757	axelar-stellar	contractmeta-missing	packages/stellar-axelar-std/src/interfaces/testdata/contract_trivial_migration.rs	15	1	contract declaration has no authored contractmeta! entry
+61dabacb	blend-contracts-v2	contractmeta-missing	backstop/src/contract.rs	16	1	contract declaration has no authored contractmeta! entry
+b70c60e2	blend-contracts-v2	contractmeta-missing	mocks/mock-pool-factory/src/pool_factory.rs	13	1	contract declaration has no authored contractmeta! entry
+370fdc0d	blend-contracts-v2	contractmeta-missing	mocks/mock-pool/src/lib.rs	22	1	contract declaration has no authored contractmeta! entry
+ad6ff1ed	blend-contracts-v2	contractmeta-missing	mocks/moderc3156/src/lib.rs	6	1	contract declaration has no authored contractmeta! entry
+4132036a	blend-contracts-v2	contractmeta-missing	pool-factory/src/pool_factory.rs	14	1	contract declaration has no authored contractmeta! entry
+80b3f25c	blend-contracts-v2	contractmeta-missing	pool/src/contract.rs	17	1	contract declaration has no authored contractmeta! entry
+86e0d1c6	blend-contracts-v2	missing-auth	mocks/mock-pool/src/lib.rs	31	12	set_positions writes storage but no path through it calls require_auth (write at line 38)
+9c3eac2f	blend-contracts-v2	missing-auth	mocks/moderc3156/src/lib.rs	15	12	set_re_entrant writes storage but no path through it calls require_auth (write at line 18)
+f547973b	blend-contracts-v2	unchecked-arithmetic	backstop/src/contract.rs	190	13	"__constructor: ""drop_total += amount"" is unchecked arithmetic on a token-sized integer; use checked_add or saturating_add"
+4dbfc5db	blend-contracts-v2	unchecked-arithmetic	backstop/src/contract.rs	192	12	"__constructor: ""drop_total + MAX_BACKFILLED_EMISSIONS"" is unchecked arithmetic on a token-sized integer; use checked_add or saturating_add"
+c0d5a24a	blend-contracts-v2	unchecked-arithmetic	backstop/src/contract.rs	192	52	"__constructor: ""50_000_000 * SCALAR_7"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+e8895fe3	kale-sc	contractmeta-missing	contracts/kale-sc/src/lib.rs	27	1	contract declaration has no authored contractmeta! entry
+7cbdf145	private-payments	contractmeta-missing	contracts/asp-membership/src/lib.rs	107	1	contract declaration has no authored contractmeta! entry
+baef8b56	private-payments	contractmeta-missing	contracts/asp-non-membership/src/lib.rs	108	1	contract declaration has no authored contractmeta! entry
+1dd1088e	private-payments	contractmeta-missing	contracts/circom-groth16-verifier/src/lib.rs	79	1	contract declaration has no authored contractmeta! entry
+23997924	private-payments	contractmeta-missing	contracts/pool-core/src/ext_data.rs	86	5	contract declaration has no authored contractmeta! entry
+96398b75	private-payments	contractmeta-missing	contracts/pool-core/src/totals.rs	117	5	contract declaration has no authored contractmeta! entry
+bc9319e9	private-payments	contractmeta-missing	contracts/pool-gvk/src/pool_gvk.rs	255	1	contract declaration has no authored contractmeta! entry
+94a9f1e2	private-payments	contractmeta-missing	contracts/pool/src/pool.rs	225	1	contract declaration has no authored contractmeta! entry
+5b3388f6	private-payments	contractmeta-missing	contracts/public-key-registry/src/lib.rs	173	1	contract declaration has no authored contractmeta! entry
+0a5e2dc0	private-payments	contractmeta-missing	contracts/soroban-utils/src/event_chain.rs	143	5	contract declaration has no authored contractmeta! entry
+c6cbe8a7	private-payments	contractmeta-missing	contracts/soroban-utils/src/ttl.rs	72	5	contract declaration has no authored contractmeta! entry
+2f15dcab	private-payments	contractmeta-missing	contracts/soroban-utils/src/utils.rs	194	1	contract declaration has no authored contractmeta! entry
+d183d4ae	private-payments	missing-ttl-extension	contracts/asp-non-membership/src/lib.rs	127	36	this contract writes persistent storage but never extends a persistent TTL
+7c3554a5	private-payments	missing-ttl-extension	contracts/pool-gvk/src/pool_gvk.rs	313	36	this contract writes persistent storage but never extends a persistent TTL
+0e6f0912	private-payments	missing-ttl-extension	contracts/pool/src/pool.rs	277	36	this contract writes persistent storage but never extends a persistent TTL
+116cf031	private-payments	missing-ttl-extension	contracts/public-key-registry/src/lib.rs	274	36	this contract writes persistent storage but never extends a persistent TTL
+7f3d40c9	private-payments	panic-in-contract	contracts/public-key-registry/src/lib.rs	188	14	get_kdf_domain calls expect(), which aborts with an opaque host error when the value is absent
+886bc8b3	private-payments	panic-in-contract	contracts/public-key-registry/src/lib.rs	196	14	get_verifier calls expect(), which aborts with an opaque host error when the value is absent
+09d38d0e	scout-soroban-examples	contractmeta-missing	amm/cpamm/src/lib.rs	11	1	contract declaration has no authored contractmeta! entry
+c0a093e2	scout-soroban-examples	contractmeta-missing	amm/csamm/src/lib.rs	11	1	contract declaration has no authored contractmeta! entry
+901211cf	scout-soroban-examples	contractmeta-missing	amm/src/lib.rs	10	1	contract declaration has no authored contractmeta! entry
+3e62855f	scout-soroban-examples	contractmeta-missing	amm/token/src/contract.rs	22	1	contract declaration has no authored contractmeta! entry
+719f4aa4	scout-soroban-examples	contractmeta-missing	governance/governance/src/lib.rs	66	1	contract declaration has no authored contractmeta! entry
+fac43dc5	scout-soroban-examples	contractmeta-missing	governance/mock-contract/src/lib.rs	14	1	contract declaration has no authored contractmeta! entry
+04e1cd3d	scout-soroban-examples	contractmeta-missing	multi-contract-caller/adder/src/lib.rs	25	1	contract declaration has no authored contractmeta! entry
+65f15903	scout-soroban-examples	contractmeta-missing	multi-contract-caller/caller/src/lib.rs	27	1	contract declaration has no authored contractmeta! entry
+a9f1e180	scout-soroban-examples	contractmeta-missing	multi-contract-caller/storage/src/lib.rs	10	1	contract declaration has no authored contractmeta! entry
+5af8bb70	scout-soroban-examples	contractmeta-missing	multi-contract-caller/subber/src/lib.rs	25	1	contract declaration has no authored contractmeta! entry
+401ef1dd	scout-soroban-examples	contractmeta-missing	multisig/src/lib.rs	97	1	contract declaration has no authored contractmeta! entry
+3482105b	scout-soroban-examples	contractmeta-missing	payment-channel/src/lib.rs	38	1	contract declaration has no authored contractmeta! entry
+c2097514	scout-soroban-examples	contractmeta-missing	vesting/src/lib.rs	5	1	contract declaration has no authored contractmeta! entry
+6dfb53be	scout-soroban-examples	missing-auth	amm/src/lib.rs	83	12	initialize writes storage but no path through it calls require_auth (write at line 96)
+bc3724a0	scout-soroban-examples	missing-auth	governance/governance/src/lib.rs	70	12	initialize writes storage but no path through it calls require_auth (write at line 106)
+1bd49072	scout-soroban-examples	missing-auth	governance/governance/src/lib.rs	110	12	propose_tx writes storage but no path through it calls require_auth (write at line 142)
+f69fe9bc	scout-soroban-examples	missing-auth	governance/mock-contract/src/lib.rs	19	12	initialize writes storage but no path through it calls require_auth (write at line 25)
+6c4eeacd	scout-soroban-examples	missing-auth	multi-contract-caller/caller/src/lib.rs	72	12	init writes storage but no path through it calls require_auth (write at line 76)
+dc7251ee	scout-soroban-examples	missing-auth	multi-contract-caller/caller/src/lib.rs	79	12	flip writes storage but no path through it calls require_auth (write at line 82)
+a61c9cf9	scout-soroban-examples	missing-auth	multi-contract-caller/storage/src/lib.rs	22	12	set writes storage but no path through it calls require_auth (write at line 23)
+760222d6	scout-soroban-examples	missing-auth	multisig/src/lib.rs	102	12	initialize_multisig writes storage but no path through it calls require_auth (write at line 127)
+d5b5f42b	scout-soroban-examples	missing-auth	multisig/src/lib.rs	331	12	execute_transaction writes storage but no path through it calls require_auth (write at line 347)
+8d2fd6b3	scout-soroban-examples	missing-auth	vesting/src/lib.rs	56	12	new_vesting writes storage but no path through it calls require_auth (write at line 78)
+bcae9f92	scout-soroban-examples	missing-reinit-guard	governance/mock-contract/src/lib.rs	19	12	initialize is an initializer that can mutate state without a one-shot has/get guard
+7d3c633c	scout-soroban-examples	missing-ttl-extension	vesting/src/lib.rs	78	36	this contract writes persistent storage but never extends a persistent TTL
+8e116c58	scout-soroban-examples	panic-in-contract	amm/src/lib.rs	307	38	withdraw calls unwrap(), which aborts with an opaque host error when the value is absent
+975ab4af	scout-soroban-examples	panic-in-contract	amm/src/lib.rs	308	37	withdraw calls unwrap(), which aborts with an opaque host error when the value is absent
+159649ff	scout-soroban-examples	panic-in-contract	amm/token/src/contract.rs	28	13	initialize calls panic!, which reaches the caller as an opaque host error with no contract error code
+1a1ffaef	scout-soroban-examples	panic-in-contract	amm/token/src/contract.rs	32	13	initialize calls panic!, which reaches the caller as an opaque host error with no contract error code
+ab56e24f	scout-soroban-examples	panic-in-contract	governance/governance/src/lib.rs	203	65	close_proposal calls unwrap(), which aborts with an opaque host error when the value is absent
+b08d430c	scout-soroban-examples	panic-in-contract	governance/governance/src/lib.rs	229	25	get_state calls unwrap(), which aborts with an opaque host error when the value is absent
+a26ec117	scout-soroban-examples	panic-in-contract	governance/governance/src/lib.rs	244	14	get_proposal calls unwrap(), which aborts with an opaque host error when the value is absent
+4fdabbd9	scout-soroban-examples	panic-in-contract	governance/mock-contract/src/lib.rs	36	46	get_state calls unwrap(), which aborts with an opaque host error when the value is absent
+e42e2341	scout-soroban-examples	panic-in-contract	multi-contract-caller/storage/src/lib.rs	20	70	get calls unwrap(), which aborts with an opaque host error when the value is absent
+bac791d6	scout-soroban-examples	panic-in-contract	multisig/src/lib.rs	462	14	get_proposed_tx calls unwrap(), which aborts with an opaque host error when the value is absent
+060e0cfe	scout-soroban-examples	panic-in-contract	vesting/src/lib.rs	136	13	add_vest calls panic!, which reaches the caller as an opaque host error with no contract error code
+6eb371e0	scout-soroban-examples	unchecked-arithmetic	payment-channel/src/lib.rs	100	19	"close: ""state.allowance - state.withdrawn"" is unchecked arithmetic on a token-sized integer; use checked_sub or saturating_sub"
+2f00b106	scout-soroban-examples	unchecked-arithmetic	payment-channel/src/lib.rs	119	34	"withdraw: ""state.allowance - state.withdrawn"" is unchecked arithmetic on a token-sized integer; use checked_sub or saturating_sub"
+d1c33827	scout-soroban-examples	unchecked-arithmetic	payment-channel/src/lib.rs	120	9	"withdraw: ""state.withdrawn += amount_to_withdraw"" is unchecked arithmetic on a token-sized integer; use checked_add or saturating_add"
+a8e87199	scout-soroban-examples	unchecked-arithmetic	payment-channel/src/lib.rs	183	15	"modify_allowance: ""allowance - state.allowance"" is unchecked arithmetic on a token-sized integer; use checked_sub or saturating_sub"
+c8d434eb	scout-soroban-examples	unchecked-arithmetic	payment-channel/src/lib.rs	190	15	"modify_allowance: ""allowance - state.allowance"" is unchecked arithmetic on a token-sized integer; use checked_sub or saturating_sub"
+47c9bc35	soroban-examples	contractmeta-missing	account/src/lib.rs	16	1	contract declaration has no authored contractmeta! entry
+2fecc777	soroban-examples	contractmeta-missing	alloc/src/lib.rs	7	1	contract declaration has no authored contractmeta! entry
+fef1da8c	soroban-examples	contractmeta-missing	atomic_multiswap/src/lib.rs	27	1	contract declaration has no authored contractmeta! entry
+b6147c41	soroban-examples	contractmeta-missing	atomic_swap/src/lib.rs	10	1	contract declaration has no authored contractmeta! entry
+9d22ebe1	soroban-examples	contractmeta-missing	auth/src/lib.rs	22	1	contract declaration has no authored contractmeta! entry
+ac58e1dd	soroban-examples	contractmeta-missing	bls_signature/src/lib.rs	20	1	contract declaration has no authored contractmeta! entry
+bedd0c79	soroban-examples	contractmeta-missing	cross_contract/contract_a/src/lib.rs	6	1	contract declaration has no authored contractmeta! entry
+959a0e84	soroban-examples	contractmeta-missing	cross_contract/contract_b/src/lib.rs	12	1	contract declaration has no authored contractmeta! entry
+6f34f4c1	soroban-examples	contractmeta-missing	custom_types/src/lib.rs	14	1	contract declaration has no authored contractmeta! entry
+c821ff0f	soroban-examples	contractmeta-missing	deep_contract_auth/src/lib.rs	24	5	contract declaration has no authored contractmeta! entry
+3f26a175	soroban-examples	contractmeta-missing	deployer/contract/src/lib.rs	6	1	contract declaration has no authored contractmeta! entry
+fd64e6ff	soroban-examples	contractmeta-missing	deployer/deployer/src/lib.rs	8	1	contract declaration has no authored contractmeta! entry
+3465380f	soroban-examples	contractmeta-missing	errors/src/lib.rs	15	1	contract declaration has no authored contractmeta! entry
+4af95642	soroban-examples	contractmeta-missing	eth_abi/src/lib.rs	17	1	contract declaration has no authored contractmeta! entry
+409262f6	soroban-examples	contractmeta-missing	events/src/lib.rs	15	1	contract declaration has no authored contractmeta! entry
+54d0ebc8	soroban-examples	contractmeta-missing	fuzzing/src/lib.rs	46	1	contract declaration has no authored contractmeta! entry
+2642a367	soroban-examples	contractmeta-missing	groth16_verifier/contracts/bls12_381_verifier/src/lib.rs	34	1	contract declaration has no authored contractmeta! entry
+93e76361	soroban-examples	contractmeta-missing	groth16_verifier/contracts/bn254_verifier/src/lib.rs	34	1	contract declaration has no authored contractmeta! entry
+47410d93	soroban-examples	contractmeta-missing	hello_world/src/lib.rs	5	1	contract declaration has no authored contractmeta! entry
+48ce409b	soroban-examples	contractmeta-missing	import_ark_bn254/src/lib.rs	17	1	contract declaration has no authored contractmeta! entry
+8a719411	soroban-examples	contractmeta-missing	increment/src/lib.rs	7	1	contract declaration has no authored contractmeta! entry
+d18a6d66	soroban-examples	contractmeta-missing	increment_with_fuzz/src/lib.rs	7	1	contract declaration has no authored contractmeta! entry
+0b9c1add	soroban-examples	contractmeta-missing	increment_with_pause/src/lib.rs	10	1	contract declaration has no authored contractmeta! entry
+4783d432	soroban-examples	contractmeta-missing	increment_with_pause/src/test_mock.rs	8	5	contract declaration has no authored contractmeta! entry
+af4987be	soroban-examples	contractmeta-missing	logging/src/lib.rs	5	1	contract declaration has no authored contractmeta! entry
+860a297e	soroban-examples	contractmeta-missing	merkle_distribution/src/lib.rs	40	1	contract declaration has no authored contractmeta! entry
+94660509	soroban-examples	contractmeta-missing	mint-lock/src/lib.rs	48	1	contract declaration has no authored contractmeta! entry
+afa10b30	soroban-examples	contractmeta-missing	modular_account/src/lib.rs	26	1	contract declaration has no authored contractmeta! entry
+0d533ba4	soroban-examples	contractmeta-missing	multisig_1_of_n_account/contract/src/lib.rs	12	1	contract declaration has no authored contractmeta! entry
+b0684214	soroban-examples	contractmeta-missing	other_custom_types/src/lib.rs	10	1	contract declaration has no authored contractmeta! entry
+b7fce956	soroban-examples	contractmeta-missing	pause/src/lib.rs	7	1	contract declaration has no authored contractmeta! entry
+2c6c30e8	soroban-examples	contractmeta-missing	privacy-pools/contract/src/lib.rs	58	1	contract declaration has no authored contractmeta! entry
+e643f5ae	soroban-examples	contractmeta-missing	simple_account/src/lib.rs	11	1	contract declaration has no authored contractmeta! entry
+4128a634	soroban-examples	contractmeta-missing	single_offer/src/lib.rs	34	1	contract declaration has no authored contractmeta! entry
+22dbd93e	soroban-examples	contractmeta-missing	timelock/src/lib.rs	42	1	contract declaration has no authored contractmeta! entry
+aaeacd26	soroban-examples	contractmeta-missing	token/src/contract.rs	24	1	contract declaration has no authored contractmeta! entry
+eb585558	soroban-examples	contractmeta-missing	ttl/src/lib.rs	13	1	contract declaration has no authored contractmeta! entry
+048804a4	soroban-examples	contractmeta-missing	upgradeable_contract/new_contract/src/lib.rs	13	1	contract declaration has no authored contractmeta! entry
+7cde7790	soroban-examples	contractmeta-missing	upgradeable_contract/old_contract/src/lib.rs	12	1	contract declaration has no authored contractmeta! entry
+fbf0e90f	soroban-examples	contractmeta-missing	workspace/contract_a/src/lib.rs	7	1	contract declaration has no authored contractmeta! entry
+8efeacd4	soroban-examples	contractmeta-missing	workspace/contract_b/src/lib.rs	7	1	contract declaration has no authored contractmeta! entry
+ec240b1b	soroban-examples	missing-auth	custom_types/src/lib.rs	19	12	increment writes storage but no path through it calls require_auth (write at line 28)
+821106b0	soroban-examples	missing-auth	errors/src/lib.rs	21	12	increment writes storage but no path through it calls require_auth (write at line 32)
+42c08e28	soroban-examples	missing-auth	events/src/lib.rs	20	12	increment writes storage but no path through it calls require_auth (write at line 28)
+af8b6c92	soroban-examples	missing-auth	increment/src/lib.rs	12	12	increment writes storage but no path through it calls require_auth (write at line 21)
+8ca516af	soroban-examples	missing-auth	increment_with_fuzz/src/lib.rs	12	12	increment writes storage but no path through it calls require_auth (write at line 21)
+90cede42	soroban-examples	missing-auth	increment_with_pause/src/lib.rs	30	12	increment writes storage but no path through it calls require_auth (write at line 45)
+74cf5633	soroban-examples	missing-auth	other_custom_types/src/lib.rs	114	12	inc writes storage but no path through it calls require_auth (write at line 117)
+58763ace	soroban-examples	missing-auth	pause/src/lib.rs	15	12	set writes storage but no path through it calls require_auth (write at line 16)
+f9968348	soroban-examples	missing-auth	ttl/src/lib.rs	18	12	setup writes storage but no path through it calls require_auth (write at line 19)
+43af9039	soroban-examples	missing-reinit-guard	ttl/src/lib.rs	18	12	setup is an initializer that can mutate state without a one-shot has/get guard
+8ed61d01	soroban-examples	missing-ttl-extension	auth/src/lib.rs	58	36	this contract writes persistent storage but never extends a persistent TTL
+7e259db3	soroban-examples	missing-ttl-extension	bls_signature/src/lib.rs	50	36	this contract writes persistent storage but never extends a persistent TTL
+ae0ebb6f	soroban-examples	missing-ttl-extension	fuzzing/src/lib.rs	89	36	this contract writes persistent storage but never extends a persistent TTL
+a7a3c93c	soroban-examples	missing-ttl-extension	liquidity_pool/src/lib.rs	61	10	this contract writes persistent storage but never extends a persistent TTL
+270483af	soroban-examples	missing-ttl-extension	mint-lock/src/lib.rs	76	14	this contract writes persistent storage but never extends a persistent TTL
+6d904ff0	soroban-examples	missing-ttl-extension	modular_account/src/lib.rs	35	18	this contract writes persistent storage but never extends a persistent TTL
+12e06b0c	soroban-examples	missing-ttl-extension	other_custom_types/src/lib.rs	117	36	this contract writes persistent storage but never extends a persistent TTL
+6ea7aaed	soroban-examples	panic-in-contract	atomic_multiswap/src/lib.rs	47	44	multi_swap calls unwrap(), which aborts with an opaque host error when the value is absent
+eb2146c8	soroban-examples	panic-in-contract	atomic_swap/src/lib.rs	30	13	swap calls panic!, which reaches the caller as an opaque host error with no contract error code
+78110d6f	soroban-examples	panic-in-contract	atomic_swap/src/lib.rs	33	13	swap calls panic!, which reaches the caller as an opaque host error with no contract error code
+13333bff	soroban-examples	panic-in-contract	cross_contract/contract_a/src/lib.rs	11	26	add calls expect(), which aborts with an opaque host error when the value is absent
+4eb2fa46	soroban-examples	panic-in-contract	deployer/contract/src/lib.rs	17	44	value calls unwrap(), which aborts with an opaque host error when the value is absent
+76975c49	soroban-examples	panic-in-contract	deployer/deployer/src/lib.rs	28	67	deploy calls unwrap(), which aborts with an opaque host error when the value is absent
+ba743ca6	soroban-examples	panic-in-contract	fuzzing/src/lib.rs	70	13	deposit calls panic!, which reaches the caller as an opaque host error with no contract error code
+e9cfcd91	soroban-examples	panic-in-contract	fuzzing/src/lib.rs	74	13	deposit calls panic!, which reaches the caller as an opaque host error with no contract error code
+1fdcf3a7	soroban-examples	panic-in-contract	fuzzing/src/lib.rs	77	13	deposit calls panic!, which reaches the caller as an opaque host error with no contract error code
+e793cf00	soroban-examples	panic-in-contract	fuzzing/src/lib.rs	80	13	deposit calls panic!, which reaches the caller as an opaque host error with no contract error code
+c854a777	soroban-examples	panic-in-contract	fuzzing/src/lib.rs	110	63	claim calls unwrap(), which aborts with an opaque host error when the value is absent
+ec8abb83	soroban-examples	panic-in-contract	fuzzing/src/lib.rs	113	13	claim calls panic!, which reaches the caller as an opaque host error with no contract error code
+1798827d	soroban-examples	panic-in-contract	fuzzing/src/lib.rs	118	13	claim calls panic!, which reaches the caller as an opaque host error with no contract error code
+16f7c84a	soroban-examples	panic-in-contract	fuzzing/src/lib.rs	122	13	claim calls panic!, which reaches the caller as an opaque host error with no contract error code
+aca621ce	soroban-examples	panic-in-contract	groth16_verifier/contracts/bls12_381_verifier/src/lib.rs	49	51	verify_proof calls unwrap(), which aborts with an opaque host error when the value is absent
+a7c23ebe	soroban-examples	panic-in-contract	groth16_verifier/contracts/bn254_verifier/src/lib.rs	49	51	verify_proof calls unwrap(), which aborts with an opaque host error when the value is absent
+0ab74d93	soroban-examples	panic-in-contract	import_ark_bn254/src/lib.rs	27	68	mock_verify calls unwrap(), which aborts with an opaque host error when the value is absent
+05aef788	soroban-examples	panic-in-contract	import_ark_bn254/src/lib.rs	30	68	mock_verify calls unwrap(), which aborts with an opaque host error when the value is absent
+d6e6c639	soroban-examples	panic-in-contract	increment_with_pause/src/lib.rs	31	75	increment calls unwrap(), which aborts with an opaque host error when the value is absent
+0829adb0	soroban-examples	panic-in-contract	liquidity_pool/src/lib.rs	153	13	__constructor calls panic!, which reaches the caller as an opaque host error with no contract error code
+3afd11ff	soroban-examples	panic-in-contract	liquidity_pool/src/lib.rs	187	13	deposit calls panic!, which reaches the caller as an opaque host error with no contract error code
+e19176ba	soroban-examples	panic-in-contract	liquidity_pool/src/lib.rs	228	13	swap calls panic!, which reaches the caller as an opaque host error with no contract error code
+4111ec12	soroban-examples	panic-in-contract	liquidity_pool/src/lib.rs	236	13	swap calls panic!, which reaches the caller as an opaque host error with no contract error code
+ef18cf66	soroban-examples	panic-in-contract	liquidity_pool/src/lib.rs	274	13	swap calls panic!, which reaches the caller as an opaque host error with no contract error code
+405ad3fb	soroban-examples	panic-in-contract	liquidity_pool/src/lib.rs	287	13	swap calls panic!, which reaches the caller as an opaque host error with no contract error code
+52306f61	soroban-examples	panic-in-contract	liquidity_pool/src/lib.rs	308	13	withdraw calls panic!, which reaches the caller as an opaque host error with no contract error code
+f4c22d19	soroban-examples	panic-in-contract	liquidity_pool/src/lib.rs	319	13	withdraw calls panic!, which reaches the caller as an opaque host error with no contract error code
+67f444fe	soroban-examples	panic-in-contract	merkle_distribution/src/lib.rs	113	86	claim calls unwrap(), which aborts with an opaque host error when the value is absent
+8ae4c45a	soroban-examples	panic-in-contract	merkle_distribution/src/lib.rs	123	14	claim calls unwrap(), which aborts with an opaque host error when the value is absent
+1c641260	soroban-examples	panic-in-contract	mint-lock/src/lib.rs	67	14	admin calls unwrap(), which aborts with an opaque host error when the value is absent
+b7d40b3f	soroban-examples	panic-in-contract	privacy-pools/contract/src/lib.rs	155	79	deposit calls unwrap(), which aborts with an opaque host error when the value is absent
+831bc7d7	soroban-examples	panic-in-contract	privacy-pools/contract/src/lib.rs	216	13	withdraw calls panic!, which reaches the caller as an opaque host error with no contract error code
+8c8c3f50	soroban-examples	panic-in-contract	privacy-pools/contract/src/lib.rs	220	79	withdraw calls unwrap(), which aborts with an opaque host error when the value is absent
+2e88f04d	soroban-examples	panic-in-contract	privacy-pools/contract/src/lib.rs	229	69	withdraw calls unwrap(), which aborts with an opaque host error when the value is absent
+c9d94e69	soroban-examples	panic-in-contract	privacy-pools/contract/src/lib.rs	230	62	withdraw calls unwrap(), which aborts with an opaque host error when the value is absent
+b2abc5c1	soroban-examples	panic-in-contract	privacy-pools/contract/src/lib.rs	235	62	withdraw calls unwrap(), which aborts with an opaque host error when the value is absent
+b3adfa3e	soroban-examples	panic-in-contract	privacy-pools/contract/src/lib.rs	236	64	withdraw calls unwrap(), which aborts with an opaque host error when the value is absent
+4943798c	soroban-examples	panic-in-contract	privacy-pools/contract/src/lib.rs	237	58	withdraw calls unwrap(), which aborts with an opaque host error when the value is absent
+ec0db79b	soroban-examples	panic-in-contract	privacy-pools/contract/src/lib.rs	238	70	withdraw calls unwrap(), which aborts with an opaque host error when the value is absent
+a7bca2f3	soroban-examples	panic-in-contract	privacy-pools/contract/src/lib.rs	273	65	withdraw calls unwrap(), which aborts with an opaque host error when the value is absent
+a865432d	soroban-examples	panic-in-contract	privacy-pools/contract/src/lib.rs	359	79	get_balance calls unwrap(), which aborts with an opaque host error when the value is absent
+4779c805	soroban-examples	panic-in-contract	privacy-pools/contract/src/lib.rs	448	50	get_admin calls unwrap(), which aborts with an opaque host error when the value is absent
+c2c93dbb	soroban-examples	panic-in-contract	simple_account/src/lib.rs	26	13	__constructor calls panic!, which reaches the caller as an opaque host error with no contract error code
+f42b19d9	soroban-examples	panic-in-contract	simple_account/src/lib.rs	59	14	__check_auth calls unwrap(), which aborts with an opaque host error when the value is absent
+c83310f2	soroban-examples	panic-in-contract	single_offer/src/lib.rs	60	13	create calls panic!, which reaches the caller as an opaque host error with no contract error code
+8ecc8593	soroban-examples	panic-in-contract	single_offer/src/lib.rs	63	13	create calls panic!, which reaches the caller as an opaque host error with no contract error code
+aff8a90e	soroban-examples	panic-in-contract	single_offer/src/lib.rs	101	13	trade calls panic!, which reaches the caller as an opaque host error with no contract error code
+68651d0b	soroban-examples	panic-in-contract	single_offer/src/lib.rs	143	13	updt_price calls panic!, which reaches the caller as an opaque host error with no contract error code
+bc016b29	soroban-examples	panic-in-contract	timelock/src/lib.rs	66	13	deposit calls panic!, which reaches the caller as an opaque host error with no contract error code
+29e8aef8	soroban-examples	panic-in-contract	timelock/src/lib.rs	69	13	deposit calls panic!, which reaches the caller as an opaque host error with no contract error code
+4472305d	soroban-examples	panic-in-contract	timelock/src/lib.rs	100	61	claim calls unwrap(), which aborts with an opaque host error when the value is absent
+8086f1df	soroban-examples	panic-in-contract	timelock/src/lib.rs	103	13	claim calls panic!, which reaches the caller as an opaque host error with no contract error code
+8b57f147	soroban-examples	panic-in-contract	timelock/src/lib.rs	108	13	claim calls panic!, which reaches the caller as an opaque host error with no contract error code
+fd918ff5	soroban-examples	panic-in-contract	token/src/contract.rs	39	13	__constructor calls panic!, which reaches the caller as an opaque host error with no contract error code
+b183b6e4	soroban-examples	panic-in-contract	upgradeable_contract/new_contract/src/lib.rs	27	74	handle_upgrade calls unwrap(), which aborts with an opaque host error when the value is absent
+1eda8f8e	soroban-examples	panic-in-contract	upgradeable_contract/new_contract/src/lib.rs	43	77	upgrade calls unwrap(), which aborts with an opaque host error when the value is absent
+1e8e4b14	soroban-examples	panic-in-contract	upgradeable_contract/old_contract/src/lib.rs	25	74	upgrade calls unwrap(), which aborts with an opaque host error when the value is absent
+5963aa81	soroban-examples	unchecked-arithmetic	alloc/src/lib.rs	18	13	"sum: ""sum += i"" is unchecked arithmetic on a token-sized integer; use checked_add or saturating_add"
+6290f192	soroban-examples	unchecked-arithmetic	eth_abi/src/lib.rs	41	16	"exec: ""input.b + input.c"" is unchecked arithmetic on a token-sized integer; use checked_add or saturating_add"
+22ceb991	soroban-examples	unchecked-arithmetic	fuzzing/src/lib.rs	133	27	"claim: ""claimable_balance.amount - amount"" is unchecked arithmetic on a token-sized integer; use checked_sub or saturating_sub"
+f6eabe24	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	202	29	"deposit: ""balance_a * total_shares"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+3a1b2cd4	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	203	29	"deposit: ""balance_b * total_shares"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+900b5ff0	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	206	14	"deposit: ""balance_a * balance_b"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+a14d7896	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	209	30	"deposit: ""new_total_shares - total_shares"" is unchecked arithmetic on a token-sized integer; use checked_sub or saturating_sub"
+64b2c7c3	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	232	17	"swap: ""reserve_sell * out * 1000"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+fecf43fb	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	232	17	"swap: ""reserve_sell * out"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+7994f754	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	233	17	"swap: ""(reserve_buy - out) * 997"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+2544deac	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	233	18	"swap: ""reserve_buy - out"" is unchecked arithmetic on a token-sized integer; use checked_sub or saturating_sub"
+d109ff34	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	234	27	"swap: ""(n / d) + 1"" is unchecked arithmetic on a token-sized integer; use checked_add or saturating_add"
+213b167f	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	257	25	"swap: ""balance - reserve - out"" is unchecked arithmetic on a token-sized integer; use checked_sub or saturating_sub"
+758da20e	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	257	25	"swap: ""balance - reserve"" is unchecked arithmetic on a token-sized integer; use checked_sub or saturating_sub"
+49f9c5b3	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	259	17	"swap: ""residue_numerator * delta"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+4b78ed3f	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	261	17	"swap: ""residue_denominator * delta"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+1c1bb392	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	263	13	"swap: ""residue_denominator * reserve + adj_delta"" is unchecked arithmetic on a token-sized integer; use checked_add or saturating_add"
+93cc9441	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	263	13	"swap: ""residue_denominator * reserve"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+35118bbb	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	270	25	"swap: ""residue_denominator * reserve_a"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+be884616	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	271	25	"swap: ""residue_denominator * reserve_b"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+91cab1cc	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	273	12	"swap: ""new_inv_a * new_inv_b"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+355d4b57	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	273	36	"swap: ""old_inv_a * old_inv_b"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+71659742	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	283	29	"swap: ""balance_a - out_a"" is unchecked arithmetic on a token-sized integer; use checked_sub or saturating_sub"
+297c568e	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	284	29	"swap: ""balance_b - out_b"" is unchecked arithmetic on a token-sized integer; use checked_sub or saturating_sub"
+9167ac3b	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	315	22	"withdraw: ""balance_a * share_amount"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+9d8098f8	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	316	22	"withdraw: ""balance_b * share_amount"" is unchecked arithmetic on a token-sized integer; use checked_mul or saturating_mul"
+8da90294	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	325	27	"withdraw: ""balance_a - out_a"" is unchecked arithmetic on a token-sized integer; use checked_sub or saturating_sub"
+4e318588	soroban-examples	unchecked-arithmetic	liquidity_pool/src/lib.rs	326	27	"withdraw: ""balance_b - out_b"" is unchecked arithmetic on a token-sized integer; use checked_sub or saturating_sub"
+d544d55d	soroban-examples	unchecked-arithmetic	mint-lock/src/lib.rs	148	33	"mint: ""minter_stats.consumed_limit + amount"" is unchecked arithmetic on a token-sized integer; use checked_add or saturating_add"
+60a2136e	soroban-governor	contractmeta-missing	contracts/governor/src/contract.rs	19	1	contract declaration has no authored contractmeta! entry
+a33509ad	soroban-governor	contractmeta-missing	contracts/mock-subcall/src/contract.rs	13	1	contract declaration has no authored contractmeta! entry
+8c6c99fc	soroban-governor	contractmeta-missing	contracts/votes/src/contract.rs	48	1	contract declaration has no authored contractmeta! entry
+794cb20e	soroswap-core	contractmeta-missing	contracts/factory/src/lib.rs	28	1	contract declaration has no authored contractmeta! entry
+3c4bdd46	soroswap-core	contractmeta-missing	contracts/library/src/lib.rs	166	1	contract declaration has no authored contractmeta! entry
+8a711eb8	soroswap-core	contractmeta-missing	contracts/pair/src/soroswap_pair_token/contract.rs	49	1	contract declaration has no authored contractmeta! entry
+2c7080ad	soroswap-core	contractmeta-missing	contracts/router/src/lib.rs	385	1	contract declaration has no authored contractmeta! entry
+fb4d6ba9	soroswap-core	contractmeta-missing	contracts/token/src/contract.rs	22	1	contract declaration has no authored contractmeta! entry
+318d55f7	soroswap-core	panic-in-contract	contracts/token/src/contract.rs	28	13	initialize calls panic!, which reaches the caller as an opaque host error with no contract error code
+bd172c0d	soroswap-core	panic-in-contract	contracts/token/src/contract.rs	32	13	initialize calls panic!, which reaches the caller as an opaque host error with no contract error code
+12198f58	stellar-contracts	contractmeta-missing	examples/confidential/auditor/src/contract.rs	11	1	contract declaration has no authored contractmeta! entry
+ee691052	stellar-contracts	contractmeta-missing	examples/fee-forwarder-permissioned/src/contract.rs	63	1	contract declaration has no authored contractmeta! entry
+001ef34b	stellar-contracts	contractmeta-missing	examples/fee-forwarder-permissionless/src/contract.rs	57	1	contract declaration has no authored contractmeta! entry
+2728d06b	stellar-contracts	contractmeta-missing	examples/fungible-allowlist/src/contract.rs	20	1	contract declaration has no authored contractmeta! entry
+0e223c69	stellar-contracts	contractmeta-missing	examples/fungible-blocklist/src/contract.rs	21	1	contract declaration has no authored contractmeta! entry
+bd8bfb0c	stellar-contracts	contractmeta-missing	examples/fungible-capped/src/contract.rs	17	1	contract declaration has no authored contractmeta! entry
+91c6dc60	stellar-contracts	contractmeta-missing	examples/fungible-governor-timelock/governor/src/governor.rs	17	1	contract declaration has no authored contractmeta! entry
+887141d5	stellar-contracts	contractmeta-missing	examples/fungible-governor-timelock/token/src/token.rs	8	1	contract declaration has no authored contractmeta! entry
+e5aad051	stellar-contracts	contractmeta-missing	examples/fungible-governor/governor/src/governor.rs	5	1	contract declaration has no authored contractmeta! entry
+cb5b1179	stellar-contracts	contractmeta-missing	examples/fungible-governor/token/src/token.rs	8	1	contract declaration has no authored contractmeta! entry
+76509bd7	stellar-contracts	contractmeta-missing	examples/fungible-merkle-airdrop/src/contract.rs	47	1	contract declaration has no authored contractmeta! entry
+d11c1e36	stellar-contracts	contractmeta-missing	examples/fungible-pausable/src/contract.rs	23	1	contract declaration has no authored contractmeta! entry
+d3c753c3	stellar-contracts	contractmeta-missing	examples/fungible-vault/src/contract.rs	10	1	contract declaration has no authored contractmeta! entry
+aed1ab21	stellar-contracts	contractmeta-missing	examples/fungible-votes/src/contract.rs	10	1	contract declaration has no authored contractmeta! entry
+c2650280	stellar-contracts	contractmeta-missing	examples/merkle-voting/src/contract.rs	47	1	contract declaration has no authored contractmeta! entry
+9866d78d	stellar-contracts	contractmeta-missing	examples/multisig-smart-account/account/src/contract.rs	20	1	contract declaration has no authored contractmeta! entry
+867c7d85	stellar-contracts	contractmeta-missing	examples/multisig-smart-account/ed25519-verifier/src/contract.rs	11	1	contract declaration has no authored contractmeta! entry
+d0ae5d99	stellar-contracts	contractmeta-missing	examples/multisig-smart-account/spending-limit-policy/src/contract.rs	25	1	contract declaration has no authored contractmeta! entry
+a2fdcb01	stellar-contracts	contractmeta-missing	examples/multisig-smart-account/threshold-policy/src/contract.rs	15	1	contract declaration has no authored contractmeta! entry
+3abe459f	stellar-contracts	contractmeta-missing	examples/multisig-smart-account/webauthn-verifier/src/contract.rs	27	1	contract declaration has no authored contractmeta! entry
+ec0f0160	stellar-contracts	contractmeta-missing	examples/multisig-smart-account/weighted-threshold-policy/src/contract.rs	8	1	contract declaration has no authored contractmeta! entry
+5822deab	stellar-contracts	contractmeta-missing	examples/nft-access-control/src/contract.rs	11	1	contract declaration has no authored contractmeta! entry
+219966cc	stellar-contracts	contractmeta-missing	examples/nft-consecutive/src/contract.rs	19	1	contract declaration has no authored contractmeta! entry
+c24c5c11	stellar-contracts	contractmeta-missing	examples/nft-enumerable/src/contract.rs	20	1	contract declaration has no authored contractmeta! entry
+f27638f6	stellar-contracts	contractmeta-missing	examples/nft-royalties/src/contract.rs	13	1	contract declaration has no authored contractmeta! entry
+898ebe34	stellar-contracts	contractmeta-missing	examples/nft-sequential-minting/src/contract.rs	14	1	contract declaration has no authored contractmeta! entry
+0bc9deaf	stellar-contracts	contractmeta-missing	examples/ownable/src/contract.rs	17	1	contract declaration has no authored contractmeta! entry
+3f73d2aa	stellar-contracts	contractmeta-missing	examples/pausable/src/contract.rs	30	1	contract declaration has no authored contractmeta! entry
+fdc42220	stellar-contracts	contractmeta-missing	examples/rwa/claim-issuer/src/contract.rs	26	1	contract declaration has no authored contractmeta! entry
+7f608669	stellar-contracts	contractmeta-missing	examples/rwa/claim-topics-and-issuers/src/contract.rs	11	1	contract declaration has no authored contractmeta! entry
+22b413b5	stellar-contracts	contractmeta-missing	examples/rwa/compliance-country-allow/src/contract.rs	16	1	contract declaration has no authored contractmeta! entry
+d4a435bd	stellar-contracts	contractmeta-missing	examples/rwa/compliance-country-restrict/src/contract.rs	16	1	contract declaration has no authored contractmeta! entry
+f79ea3ed	stellar-contracts	contractmeta-missing	examples/rwa/compliance-initial-lockup-period/src/contract.rs	18	1	contract declaration has no authored contractmeta! entry
+2bdf3b87	stellar-contracts	contractmeta-missing	examples/rwa/compliance-max-balance/src/contract.rs	16	1	contract declaration has no authored contractmeta! entry
+a9515508	stellar-contracts	contractmeta-missing	examples/rwa/compliance-supply-limit/src/contract.rs	16	1	contract declaration has no authored contractmeta! entry
+46ddef15	stellar-contracts	contractmeta-missing	examples/rwa/compliance-time-transfers-limits/src/contract.rs	18	1	contract declaration has no authored contractmeta! entry
+1840c723	stellar-contracts	contractmeta-missing	examples/rwa/compliance-transfer-allow/src/contract.rs	16	1	contract declaration has no authored contractmeta! entry
+da4dfcdb	stellar-contracts	contractmeta-missing	examples/rwa/compliance/src/contract.rs	14	1	contract declaration has no authored contractmeta! entry
+bf29f9bd	stellar-contracts	contractmeta-missing	examples/rwa/identity-registry/src/contract.rs	15	1	contract declaration has no authored contractmeta! entry
+bd965bb3	stellar-contracts	contractmeta-missing	examples/rwa/identity-verifier/src/contract.rs	11	1	contract declaration has no authored contractmeta! entry
+0acf323e	stellar-contracts	contractmeta-missing	examples/rwa/identity/src/contract.rs	12	1	contract declaration has no authored contractmeta! entry
+5a529db2	stellar-contracts	contractmeta-missing	examples/rwa/token/src/contract.rs	17	1	contract declaration has no authored contractmeta! entry
+dd0cabd8	stellar-contracts	contractmeta-missing	examples/sac-admin-generic/src/contract.rs	35	1	contract declaration has no authored contractmeta! entry
+6e7ce645	stellar-contracts	contractmeta-missing	examples/sac-admin-wrapper/src/contract.rs	7	1	contract declaration has no authored contractmeta! entry
+b1f743ed	stellar-contracts	contractmeta-missing	examples/timelock-controller/src/contract.rs	141	1	contract declaration has no authored contractmeta! entry
+ab3079a7	stellar-contracts	contractmeta-missing	examples/upgradeable/lazy-v1/src/contract.rs	21	1	contract declaration has no authored contractmeta! entry
+f590a47a	stellar-contracts	contractmeta-missing	examples/upgradeable/lazy-v2/src/contract.rs	35	1	contract declaration has no authored contractmeta! entry
+886855c7	stellar-contracts	contractmeta-missing	examples/upgradeable/upgrader/src/contract.rs	10	1	contract declaration has no authored contractmeta! entry
+7dbfeaef	stellar-contracts	contractmeta-missing	examples/upgradeable/v1/src/contract.rs	19	1	contract declaration has no authored contractmeta! entry
+33820eb0	stellar-contracts	contractmeta-missing	examples/upgradeable/v2/src/contract.rs	28	1	contract declaration has no authored contractmeta! entry
+a0c21f88	stellar-contracts	missing-auth	examples/merkle-voting/src/contract.rs	57	12	vote writes storage but no path through it calls require_auth (write at line 66)
+67672d73	stellar-contracts	missing-auth	examples/pausable/src/contract.rs	40	12	increment writes storage but no path through it calls require_auth (write at line 46)
+ec202ac6	stellar-contracts	missing-auth	examples/pausable/src/contract.rs	52	12	emergency_reset writes storage but no path through it calls require_auth (write at line 53)
+b5bb624d	stellar-contracts	missing-auth	examples/upgradeable/lazy-v1/src/contract.rs	29	12	set_score writes storage but no path through it calls require_auth (write at line 30)
+71b9dfc5	stellar-contracts	missing-ttl-extension	examples/fungible-governor-timelock/governor/src/governor.rs	110	14	this contract writes persistent storage but never extends a persistent TTL
+e879a93b	stellar-contracts	missing-ttl-extension	examples/upgradeable/lazy-v1/src/contract.rs	30	34	this contract writes persistent storage but never extends a persistent TTL
+57f33f53	stellar-contracts	missing-ttl-extension	examples/upgradeable/lazy-v2/src/contract.rs	65	30	this contract writes persistent storage but never extends a persistent TTL
+7920de0c	stellar-contracts	panic-in-contract	examples/fungible-governor-timelock/governor/src/governor.rs	42	68	timelock calls expect(), which aborts with an opaque host error when the value is absent
+c3f701e4	stellar-contracts	panic-in-contract	examples/fungible-merkle-airdrop/src/contract.rs	75	86	claim calls unwrap(), which aborts with an opaque host error when the value is absent
+23c37013	stellar-contracts	panic-in-contract	examples/fungible-pausable/src/contract.rs	51	65	mint calls expect(), which aborts with an opaque host error when the value is absent
+724592a8	stellar-contracts	panic-in-contract	examples/merkle-voting/src/contract.rs	63	89	vote calls unwrap(), which aborts with an opaque host error when the value is absent
+23544817	stellar-contracts	panic-in-contract	examples/merkle-voting/src/contract.rs	69	73	vote calls unwrap(), which aborts with an opaque host error when the value is absent
+db9dd9a8	stellar-contracts	panic-in-contract	examples/nft-consecutive/src/contract.rs	30	57	batch_mint calls expect(), which aborts with an opaque host error when the value is absent
+3efa85f8	stellar-contracts	panic-in-contract	examples/nft-enumerable/src/contract.rs	31	57	mint calls expect(), which aborts with an opaque host error when the value is absent
+f9c523a0	stellar-contracts	panic-in-contract	examples/nft-sequential-minting/src/contract.rs	25	57	mint calls expect(), which aborts with an opaque host error when the value is absent
+23cc0012	stellar-contracts	panic-in-contract	examples/ownable/src/contract.rs	29	59	increment calls expect(), which aborts with an opaque host error when the value is absent
+b3edc490	stellar-contracts	panic-in-contract	examples/pausable/src/contract.rs	42	59	increment calls expect(), which aborts with an opaque host error when the value is absent
+48b9ba95	stellar-contracts	panic-in-contract	examples/sac-admin-generic/src/contract.rs	76	72	update_minting_limit calls expect(), which aborts with an opaque host error when the value is absent
+a4497635	stellar-contracts	panic-in-contract	examples/upgradeable/lazy-v2/src/contract.rs	54	84	get_score calls unwrap(), which aborts with an opaque host error when the value is absent
+a02da77b	stellar-contracts	panic-in-contract	examples/upgradeable/lazy-v2/src/contract.rs	59	81	get_score calls unwrap(), which aborts with an opaque host error when the value is absent
+5db00980	stellar-contracts	panic-in-contract	examples/upgradeable/v1/src/contract.rs	29	62	get_rate calls unwrap(), which aborts with an opaque host error when the value is absent
+365cdb14	stellar-contracts	panic-in-contract	examples/upgradeable/v2/src/contract.rs	48	69	migrate calls unwrap(), which aborts with an opaque host error when the value is absent
+0e81f4a5	stellar-contracts	panic-in-contract	examples/upgradeable/v2/src/contract.rs	56	62	get_rate calls unwrap(), which aborts with an opaque host error when the value is absent
+06c1893b	stellar-contracts	panic-in-contract	examples/upgradeable/v2/src/contract.rs	60	62	is_active calls unwrap(), which aborts with an opaque host error when the value is absent
+cdaa7bed	stellar-contracts	unchecked-arithmetic	examples/merkle-voting/src/contract.rs	66	49	"vote: ""current_pro + vote_data.voting_power"" is unchecked arithmetic on a token-sized integer; use checked_add or saturating_add"
+48f7df6a	stellar-contracts	unchecked-arithmetic	examples/merkle-voting/src/contract.rs	72	53	"vote: ""current_against + vote_data.voting_power"" is unchecked arithmetic on a token-sized integer; use checked_add or saturating_add"
+76c009b3	trustless-work	contractmeta-missing	contracts/escrow/src/contract.rs	14	1	contract declaration has no authored contractmeta! entry
+a29d5546	xycloans	contractmeta-missing	examples/moderc3156/src/lib.rs	13	1	contract declaration has no authored contractmeta! entry
+7989c952	xycloans	contractmeta-missing	examples/simple/src/lib.rs	26	1	contract declaration has no authored contractmeta! entry
+c4798100	xycloans	contractmeta-missing	factory/src/contract.rs	7	1	contract declaration has no authored contractmeta! entry
+98fa25ed	xycloans	contractmeta-missing	pool/src/contract.rs	7	1	contract declaration has no authored contractmeta! entry
+896fae3d	xycloans	missing-auth	examples/simple/src/lib.rs	72	12	init writes storage but no path through it calls require_auth (write at line 78)
+fbfacf5b	xycloans	missing-reinit-guard	examples/moderc3156/src/lib.rs	17	12	init is an initializer that can mutate state without a one-shot has/get guard
+152d8b74	xycloans	missing-reinit-guard	examples/simple/src/lib.rs	72	12	init is an initializer that can mutate state without a one-shot has/get guard
+a8985c53	xycloans	panic-in-contract	examples/moderc3156/src/lib.rs	26	75	exec_op calls unwrap(), which aborts with an opaque host error when the value is absent
+3b9f66b1	xycloans	unchecked-arithmetic	examples/moderc3156/src/lib.rs	36	28	"exec_op: ""amount + fee"" is unchecked arithmetic on a token-sized integer; use checked_add or saturating_add"
